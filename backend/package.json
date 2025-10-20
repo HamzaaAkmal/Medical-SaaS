@@ -1,0 +1,52 @@
+{
+  "name": "dental-saas-backend",
+  "version": "1.0.0",
+  "description": "AI-powered Dental SaaS Chatbot Backend - Node.js + Express",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "dental",
+    "saas",
+    "chatbot",
+    "ai",
+    "appointment"
+  ],
+  "author": "Dental SaaS Team",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "firebase-admin": "^12.0.0",
+    "axios": "^1.6.0",
+    "express-rate-limit": "^7.1.0",
+    "morgan": "^1.10.0",
+    "winston": "^3.11.0",
+    "uuid": "^9.0.1",
+    "helmet": "^7.1.0",
+    "express-validator": "^7.0.0",
+    "pg": "^8.11.3",
+    "jsonwebtoken": "^9.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.7",
+    "ts-node": "^10.9.2",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.52.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

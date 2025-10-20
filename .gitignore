@@ -1,0 +1,85 @@
+# .gitignore - Root level
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+*.egg-info/
+.Python
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+.prettierrc.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+.eslintcache
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Keep examples
+!.env.example
+!.env.local.example
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# CI/CD
+.github/workflows/secrets.yml
+
+# Misc
+.DS_Store
+Thumbs.db
+.turbo/
+.next/
